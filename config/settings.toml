@@ -1,0 +1,10 @@
+timezone = "Asia/Kolkata"
+interval_hours = 2
+lookback_hours = 24
+delivery_enabled = false
+schedule_enabled = false
+minimum_feeds = 5
+timeout_seconds = 12
+log_bytes = 1048576
+log_backups = 3
+transport = "gmail-self"

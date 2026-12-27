@@ -1,0 +1,11 @@
+{
+  "Ars Technica": "https://feeds.arstechnica.com/arstechnica/index",
+  "The Verge": "https://www.theverge.com/rss/index.xml",
+  "GitHub Blog": "https://blog.github.com/feed/",
+  "Microsoft Copilot Blog": "https://www.microsoft.com/en-us/copilot/blog/feed/",
+  "AWS News Blog": "https://aws.amazon.com/blogs/aws/feed/",
+  "Cloudflare Blog": "https://blog.cloudflare.com/rss/",
+  "BleepingComputer": "https://www.bleepingcomputer.com/feed/",
+  "Windows Latest": "https://www.windowslatest.com/feed/",
+  "9to5Mac": "https://9to5mac.com/feed/"
+}
