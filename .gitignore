@@ -1,0 +1,37 @@
+# Local execution and generated reports
+/data/
+/logs/
+/models/
+/feed-check.json
+*.db*
+*.sqlite*
+*.log*
+*.bak
+*.sql.gz
+*.zip
+*.html
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+build/
+dist/
+*.egg-info/
+# Private settings and credentials
+.env*
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+*credentials*
+*secret*
+*token.json
+*.local.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

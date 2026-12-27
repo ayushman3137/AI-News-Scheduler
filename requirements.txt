@@ -1,0 +1,10 @@
+httpx
+feedparser
+beautifulsoup4
+python-dateutil
+tzdata
+keyring
+pytest
+onnxruntime
+tokenizers==0.22.2
+numpy

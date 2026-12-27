@@ -1,0 +1,11 @@
+example,decision,reason
+SaaS subscription price increase,include,pricing
+Cloud service outage,include,availability
+Developer tool release,include,software
+Funding for enterprise software company,include,industry
+Hardware benchmark,exclude,hardware only
+Paid product roundup,exclude,sponsored
+Republished older release,exclude,stale
+New report about same launch,exclude,duplicate
+Unclear publication timezone,hold,verify time
+Follow-up with revised pricing,review,confirm material change
